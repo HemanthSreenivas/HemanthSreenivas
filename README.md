@@ -1,9 +1,9 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Hemanth%20S%20Vas&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Agentic%20AI%20%E2%80%A2%20RAG%20Systems%20%E2%80%A2%20MLOps&descAlignY=58&descSize=16&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header&text=Hemanth%20S%20Vas&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Forward%20Deployed%20Engineer%20%E2%80%A2%20SDE&descAlignY=58&descSize=16&animation=fadeIn" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+RAG+%2B+Agentic+AI+systems;LangGraph+%7C+FastAPI+%7C+ChromaDB+%7C+Celery;Open+to+full-time+AI%2FML+engineering+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+AI+tools+and+backend+systems;Python+%7C+FastAPI+%7C+PostgreSQL+%7C+Temporal;Open+to+AI+Engineer%2C+FDE+and+SDE+roles" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,9 +21,9 @@
 
 - 🎓 B.E. in AI & ML — Visvesvaraya Technological University (2022–2026)
 - 📍 Based in Bengaluru, India
-- 🧠 Focused on LLM agents, RAG pipelines, MLOps infrastructure, and backend APIs
+- 🧠 I build search APIs, AI agents and backend services that recover from interrupted jobs.
 - 🛠️ Working stack: LangGraph, ChromaDB, FastAPI, Celery/Temporal, Redis, Docker, GitLab CI/CD
-- 💼 **Open to full-time opportunities in AI/ML engineering**
+- 💼 **Open to full-time roles as an [AI Engineer](https://hemanthsreenivas.github.io/?role=ai#work), [Forward Deployed Engineer (FDE)](https://hemanthsreenivas.github.io/?role=fde#work) or [Software Development Engineer (SDE)](https://hemanthsreenivas.github.io/?role=sde#work)**
 
 ---
 
@@ -42,6 +42,8 @@
 - Built an Airbyte CDK-based RAG data ingestion pipeline running as standalone Dockerized connectors (no Airbyte platform, no UI/server/scheduler) — Slack and Jira sources live
 - Designed state-based incremental sync with Temporal for durable, resumable workflows, including mid-sync checkpointing and crash recovery
 - Wrote 62 automated tests for the ingestion pipeline and tuned the retrieval layer to sub-50ms latency
+- Built an [eight-stage MLOps pipeline at PromptIQ](https://hemanthsreenivas.github.io/llm-mlops-pipeline.html) using Celery, Redis and GitLab CI/CD
+- Deployed FastAPI services with Docker on AWS and GCP and monitored them with Prometheus and Grafana
 - Authored core lifecycle documentation (setup guide, project status tracking) for an internal AWS-based foundation-model fine-tuning platform spanning dataset ingestion through deployment
 
 ### Simulation AI Internships — AI Engineering Intern
@@ -57,7 +59,7 @@
 ### 🔧 MLOps LLM Automation Pipeline *(personal project)*
 `Python` `FastAPI` `Celery` `Redis` `ChromaDB` `sentence-transformers` `Ollama/vLLM`
 
-An 8-stage pipeline that turns raw data (CSV, JSON, Parquet, text) into a fine-tuned, RAG-grounded LLM agent — ingest → schema detection → embedding → training-data generation → fine-tuning → deployment → evaluation → monitoring.
+I built this version independently of my work at PromptIQ. Its eight stages turn raw data (CSV, JSON, Parquet, text) into a fine-tuned, RAG-grounded LLM agent — ingest → schema detection → embedding → training-data generation → fine-tuning → deployment → evaluation → monitoring.
 
 - 62 pytest tests, 100% pass rate, with a GitLab CI/CD pipeline (lint → test → Docker build)
 - Per-agent ChromaDB isolation to prevent data leakage between agents
