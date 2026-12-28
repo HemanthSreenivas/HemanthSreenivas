@@ -28,6 +28,13 @@
 
 ## Experience
 
+### Innovfix Private Limited | AI Intern
+*Sep 2026 – Present*
+
+- Built Social Connect Ops, a Meta Ads automation plugin for Codex and Claude Code, used by performance marketers across 10+ live apps
+- Cut campaign setup from about 1.5 hours to about 15 minutes for two campaigns per app
+- Built a social media automation plugin connected to 7+ apps
+
 ### PromptIQ Technologies Pvt. Ltd. — Agentic AI Intern / Product Contributor
 *Aug 2025 – Aug 2026*
 
